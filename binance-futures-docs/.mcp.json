@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "binance-futures-docs": {
+      "cwd": ".",
+      "command": "node",
+      "args": [
+        "./mcp/server.mjs"
+      ]
+    }
+  }
+}

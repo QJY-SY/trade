@@ -1,0 +1,34 @@
+{
+  "name": "binance-futures-docs",
+  "version": "0.1.0",
+  "description": "Binance futures documentation for Codex, covering the official USD-M and COIN-M general-info pages.",
+  "author": {
+    "name": "qjy"
+  },
+  "homepage": "https://developers.binance.com/docs/zh-CN/derivatives/usds-margined-futures/general-info",
+  "license": "MIT",
+  "keywords": [
+    "binance",
+    "futures",
+    "docs",
+    "usdm",
+    "coinm",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Binance Futures Docs",
+    "shortDescription": "Read Binance USD-M and COIN-M futures general-info docs in Codex.",
+    "longDescription": "Binance Futures Docs packages the official Binance USD-M and COIN-M general-info pages into a local MCP server. Use it to compare REST base URLs, testnet endpoints, request encoding rules, signing requirements, rate limits, and time sync behavior without leaving Codex.",
+    "developerName": "qjy",
+    "category": "Research",
+    "capabilities": [
+      "Read"
+    ],
+    "defaultPrompt": [
+      "Compare Binance USD-M and COIN-M futures general-info docs.",
+      "Check Binance futures base URLs, testnet URLs, and signing rules."
+    ]
+  }
+}
